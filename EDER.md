@@ -35,6 +35,28 @@ Ejemplo de texto en **negrita**, *cursiva* y `código`.
 - **Año:** 2021  
 - **Descripción:** Explora dualidades como bien/mal, éxito/fracaso.
 
+- ### #06 – "FUISTE TÚ (ft. Zckrap & Alfred Cave)"  
+- *Género:* Rap Romántico :contentReference[oaicite:1]{index=1}  
+- *Enlace:* https://www.youtube.com/watch?v=T86-IdCdmPs :contentReference[oaicite:2]{index=2}  
+- *Descripción:* Colaboración con Zckrap y Alfred Cave, estilo romántico-rap.
+
+- ### #07 – "TU PEOR NOVIO (ft. Fer Angell & Zckrap)"  
+- *Género:* Rap/Hip-Hop romántico :contentReference[oaicite:5]{index=5}  
+- *Enlace:* https://www.youtube.com/watch?v=Y8faVUdQf8Q :contentReference[oaicite:6]{index=6}  
+- *Descripción:* Letra con crítica romántica, colaboración.
+
+### #08 – "MI FALTA DE QUERER (ft. Fer Angell)"  
+- *Género:* Rap Triste :contentReference[oaicite:7]{index=7}  
+- *Enlace:* https://www.youtube.com/watch?v=prUvx3L1R3U :contentReference[oaicite:8]{index=8}  
+- *Descripción:* Tema melancólico, colaboración.
+
+### #09 – "AMOR SIN FRONTERAS"  
+- *Género:* Rap Triste/Romántico :contentReference[oaicite:9]{index=9}  
+- *Enlace:* https://www.youtube.com/watch?v=l0mMXpcDEPY :contentReference[oaicite:10]{index=10}  
+- *Descripción:* Letra sobre amor superando barreras.
+
+
+
 ---
 
 ## Géneros Comunes de Xion MC
